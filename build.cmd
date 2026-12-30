@@ -4,8 +4,8 @@ cd /d "%~dp0"
 
 setlocal EnableDelayedExpansion
 
-set VERSION=2606
-set VERSION_TAG=26.06
+set VERSION=2607
+set VERSION_TAG=26.07
 
 rem Platform
 set PLATFORM=%1
